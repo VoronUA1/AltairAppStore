@@ -17,6 +17,7 @@
     <a href="https://rustyard.store/apps/altair/"><img src="https://rustyard.store/badge.svg" alt="Listed on Rustyard" /></a>
   </p>
   <p>
+    <a href="README.uk-UA.md">Українська</a> ·
     <strong>English</strong> ·
     <a href="README.de-DE.md">Deutsch</a> ·
     <a href="README.es-ES.md">Español</a> ·
