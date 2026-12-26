@@ -359,7 +359,7 @@ mod tests {
         let ja = Localizer::new(Some("ja-JP"), None, None);
         assert_eq!(ja.t("nav-settings"), "設定");
         let uk = Localizer::new(Some("uk-UA"), None, None);
-        assert_eq!(uk.t("nav-discover"), "Відкрити");
+        assert_eq!(uk.t("nav-discover"), "Огляд");
         let zh = Localizer::new(Some("zh-CN"), None, None);
         assert_eq!(zh.t("nav-updates"), "应用更新");
     }
