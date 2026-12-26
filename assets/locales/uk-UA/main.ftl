@@ -1,4 +1,4 @@
-# Altair App Store — Локалізація на стандартну англійську (США)
+# Altair App Store — Українська локалізація
 #
 # Перекладачі:
 # 1. Скопіюйте цей каталог (`assets/locales/en-US/main.ftl`) у `assets/locales/<bcp47>/main.ftl` (наприклад, `de-DE`, `es-ES`, `fr-FR`, `ja-JP`, `pt-BR`).
@@ -10,8 +10,8 @@ nav-section-store = Магазин
 nav-section-manage = Керування
 nav-section-system = Система
 nav-section-app = Додаток
-nav-discover = Відкрити
-nav-browse = Переглянути
+nav-discover = Огляд
+nav-browse = Каталог
 nav-packs = Стартові пакети
 nav-library = Бібліотека
 nav-updates = Оновлення
@@ -55,7 +55,7 @@ action-add-to-pack = Додати до набору
 
 ## Відкрити та переглянути
 discover-stats = { $curated } відібраних програм • { $installed } встановлених на ПК
-discover-updates-pill = { $count } оновлень готові
+discover-updates-pill = Готово оновлень: { $count }
 browse-title-all = Усі програми
 browse-summary = { $matched } програм, що відповідають критеріям ({ $curated } відібраних • { $total } загалом проіндексовано)
 browse-rescan = Пересканувати
@@ -96,7 +96,7 @@ library-rescanning = Оновлення...
 library-export-bundle = Експортувати пакет
 library-show-all = Показати все ({ $count })
 library-collapse = Сховати, залишивши лише 150 найкращих
-library-cleanup-title = Очищення за допомогою Asistenта видалення — { $count } залишкових папок для { $app } (загалом { $mb } МБ)
+library-cleanup-title = Помічник повного видалення — { $count } залишкових папок для { $app } (загалом { $mb } МБ)
 
 ## Черга дій
 queue-title = Черга дій та журнали
@@ -183,7 +183,7 @@ settings-search-width-label = Верхня панель пошуку
 settings-font-scale-label = Масштаб шрифту інтерфейсу
 settings-accent-label = Індивідуальний акцент
 settings-accent-default = За замовчуванням теми
-settings-accent-apply = Застосувати шестнадцятковий код
+settings-accent-apply = Застосувати шістнадцятковий код
 settings-reduced-motion = Зменшена анімація (вимкнути ефекти переходу)
 settings-os-motion = Дотримуватися налаштувань «Ефекти анімації» у розділі «Візуальні ефекти» Windows
 settings-sync-win-accent = Синхронізувати основний акцент із персоналізацією Windows
@@ -456,7 +456,7 @@ sc-hud-palette = Палітра команд
 sc-hud-refresh = Оновити
 sc-hud-screens = Перемикати екрани
 sc-hud-search = Фокус на пошук
-sc-hud-sidebar = Включити/виключити бічну панель
+sc-hud-sidebar = Увімкнути/вимкнути бічну панель
 sc-hud-title = КОМБІНАЦІЇ КЛАВІШ
 settings-btn-copy-diag = Копіювати діагностичні дані
 settings-btn-open-logs-folder = Відкрити папку журналів
