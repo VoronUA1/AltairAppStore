@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Added Ukrainian (`uk-UA`) interface localization with 436 translated Fluent message keys.
+
 ## [0.7.0] - 2026-12-23
 
 ### Added
