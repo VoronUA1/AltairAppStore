@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-26
+
 ### Added
 - Added Ukrainian (`uk-UA`) interface localization with 436 translated Fluent message keys.
 
@@ -549,7 +551,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Package task matching across installed/catalog rows now matches `slug`, `winget`, `scoop`, and `choco` IDs uniformly, surfacing completion/failure notifications, status banners, and automatic inventory refreshes.
 - Embedded executable `FileDescription` in `build.rs` updated to `Altair App Store` for clean Task Manager and Windows notification headers.
 
-[Unreleased]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.7.0...HEAD
+[Unreleased]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.7.1...HEAD
+[0.7.1]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.6.3...v0.7.0
 [0.6.3]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.6.2...v0.6.3
 [0.6.2]: https://github.com/dcryptoniun/AltairAppStore/compare/v0.6.1...v0.6.2
