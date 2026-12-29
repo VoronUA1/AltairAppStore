@@ -17,6 +17,9 @@
     <a href="https://rustyard.store/apps/altair/"><img src="https://rustyard.store/badge.svg" alt="Внесено до Rustyard" /></a>
   </p>
   <p>
+    <a href="https://www.producthunt.com/products/altair-app-store?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-altair-app-store" target="_blank" rel="noopener noreferrer"><img alt="Altair App Store — нативний магазин програм для Windows на чистому Rust | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1388975&amp;theme=light&amp;t=1798546574707"></a>
+  </p>
+  <p>
     <strong>Англійська</strong> ·
     <a href="README.de-DE.md">Німецька</a> ·
     <a href="README.es-ES.md">Іспанська</a> ·
@@ -145,6 +148,16 @@ altair debloat export profile.toml              # Експортувати пр�
   <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-rose.svg" alt="Встановити за допомогою Altair (рожевий)" height="20" /></a>
 </p>
 
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-sky-md.svg" alt="Install with Altair (medium, sky)" height="36" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-indigo-md.svg" alt="Install with Altair (medium, indigo)" height="36" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-emerald-md.svg" alt="Install with Altair (medium, emerald)" height="36" /></a>
+</p>
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-sky-lg.svg" alt="Listed on Altair App Store (large, sky)" height="54" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-indigo-lg.svg" alt="Install with Altair App Store (large, indigo)" height="54" /></a>
+</p>
+
 ```markdown
 <!-- Внесено до Altair (за замовчуванням — блакитний) -->
 [![Внесено до Altair](https://altair.gerstudio.com/badge.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
@@ -154,7 +167,7 @@ altair debloat export profile.toml              # Експортувати пр�
 ```
 
 - Посилання з параметром `?launch=1` залишається безпечним для HTTPS на GitHub/GitLab/PyPI, намагається відкрити ваш додаток безпосередньо в Altair (`altair://app/<slug>` у версії v0.6.3+), а якщо Altair не встановлено, плавно перенаправляє на веб-сторінку вашого додатка.
-- Статичні URL-адреси SVG: `/badge.svg` (за замовчуванням — блакитний), `/badges/listed-<color>.svg` (`102×20`) та `/badges/install-<color>.svg` (`114×20`).
+- Статичні URL-адреси SVG: `/badges/listed-<color>-md.svg` (152×36), `/badges/install-<color>-md.svg` (164×36), `/badges/listed-<color>-lg.svg` (220×54) і `/badges/install-<color>-lg.svg` (236×54), а також  `/badge.svg` (за замовчуванням — блакитний), `/badges/listed-<color>.svg` (`102×20`) та `/badges/install-<color>.svg` (`114×20`).
 - Вашого додатка ще немає у списку? [Надішліть PR](https://github.com/dcryptoniun/altair-catalog/blob/main/CONTRIBUTING.md) або [запропонуйте свій додаток](https://github.com/dcryptoniun/altair-catalog/issues/new/choose) у [`dcryptoniun/altair-catalog`](https://github.com/dcryptoniun/altair-catalog).
 
 ## Збірка з вихідного коду
